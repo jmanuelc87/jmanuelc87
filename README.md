@@ -17,16 +17,6 @@ Somewhere between embedded firmware and cloud-native AI platforms, that's usuall
 
 ---
 
-### 🎧 currently on loop
-
-<!-- Powered by https://github.com/kittinan/spotify-github-profile -->
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=jm.carb&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=true&profanity=false&bar_color=53b14f&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
-
-
-> Soundtrack tends to swing between lo-fi for refactors, post-rock for architecture diagrams, and aggressive techno when the build is broken.
-
----
-
 ### 🛠️ stuff I reach for
 
 **languages & frameworks**
